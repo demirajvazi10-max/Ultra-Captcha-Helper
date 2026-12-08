@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Ultra Captcha Helper</title>
+  <link rel="stylesheet" href="ui.css">
+  <style> body { max-width: 720px; margin: 0 auto; padding-top: 20px; } </style>
+</head>
+<body>
+  <h1 id="title"></h1>
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+
+  <label for="uiLang" id="uiLangLabel"></label>
+  <select id="uiLang"><option value="en">English</option><option value="sr">Srpski</option></select>
+  <label class="check"><input type="checkbox" id="announce"> <span id="announceLabel"></span></label>
+
+  <h2 id="secCookie"></h2>
+  <label for="verifyLink" id="linkLabel"></label>
+  <input type="password" id="verifyLink" autocomplete="off" spellcheck="false">
+  <button id="linkSave"></button>
+  <label class="check"><input type="checkbox" id="autoRenew"> <span id="autoLabel"></span></label>
+  <button id="renewNow"></button>
+  <button id="check"></button>
+  <label for="linkSteps" id="linkHowLabel"></label>
+  <textarea id="linkSteps" rows="10" readonly></textarea>
+  <button id="signup"></button>
+
+  <h2 id="secAi"></h2>
+  <label for="ai" id="aiLabel"></label>
+  <select id="ai"><option value="gemini"></option><option value="ollama"></option></select>
+  <label class="check"><input type="checkbox" id="prefetch"> <span id="prefetchLabel"></span></label>
+  <div id="geminiBox">
+    <label for="speed" id="speedLabel"></label>
+    <select id="speed"><option value="fast"></option><option value="accurate"></option></select>
+    <label for="key" id="keyLabel"></label>
+    <input type="password" id="key" autocomplete="off">
+    <button id="keySave"></button>
+    <button id="keyLink"></button>
+  </div>
+  <div id="ollamaBox">
+    <label for="ollamaModel" id="ollamaModelLabel"></label>
+    <input type="text" id="ollamaModel" autocomplete="off">
+  </div>
+
+  <p id="privacy" class="note"></p>
+  <p id="about" class="note"></p>
+  <button id="sponsor"></button>
+  <script src="common.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
