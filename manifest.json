@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Ultra Captcha Helper",
-  "short_name": "Ultra Captcha",
+  "short_name": "UltraCaptcha",
   "version": "0.3.0",
   "description": "CAPTCHAs with a screen reader: renews the hCaptcha accessibility cookie, describes picture tasks, reads letter CAPTCHAs.",
   "author": "Demir Ajvazi",
