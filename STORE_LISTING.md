@@ -48,7 +48,6 @@ Helping people who use a screen reader get through CAPTCHAs: renewing the hCaptc
 
 - **host permissions (all sites):** CAPTCHAs appear on any site. The extension must notice an hCaptcha or reCAPTCHA on the page, run inside the CAPTCHA's own frames to read the challenge and click the pictures the user chooses, and take a picture of the visible tab (only the challenge area is used) when the user presses Alt+Shift+H.
 - **cookies:** reads only the names and expiry of hcaptcha.com cookies, to know when the hCaptcha accessibility cookie needs renewing.
-- **tabs:** opens the user's own hCaptcha link in a background tab to renew the cookie, closes it afterwards, and takes a picture of the visible tab for the description.
 - **scripting:** finds the CAPTCHA frames on the page and resets the hCaptcha widget after the cookie is renewed.
 - **storage:** keeps the settings, the user's hCaptcha link and Gemini key in the browser.
 - **Remote code:** none. All code is in the package.

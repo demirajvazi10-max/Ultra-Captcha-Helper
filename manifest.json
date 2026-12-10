@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Ultra Captcha Helper",
   "short_name": "UltraCaptcha",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "CAPTCHAs with a screen reader: renews the hCaptcha accessibility cookie, describes picture tasks, reads letter CAPTCHAs.",
   "author": "Demir Ajvazi",
   "homepage_url": "https://github.com/demirajvazi10-max",
@@ -27,7 +27,6 @@
   "permissions": [
     "storage",
     "cookies",
-    "tabs",
     "scripting"
   ],
   "host_permissions": [
